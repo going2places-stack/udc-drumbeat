@@ -1,10 +1,10 @@
 {
   "date": "2026-11-29",
-  "outcome": "PUBLISHED",
-  "note": "Published https://www.instagram.com/p/DgVDEpZG2xE/, https://www.facebook.com/1722204973251470/posts/1744001447738489; All known URLs: https://www.instagram.com/p/DgVDEpZG2xE/, https://www.facebook.com/1722204973251470/posts/1744001447738489",
+  "outcome": "ALREADY_POSTED",
+  "note": "Calendar says Posted; no new publish attempted.",
   "urls": [
     "https://www.instagram.com/p/DgVDEpZG2xE/",
     "https://www.facebook.com/1722204973251470/posts/1744001447738489"
   ],
-  "checked_at": "2026-11-29T14:30:33.468792+00:00"
+  "checked_at": "2026-11-29T21:47:21.801793+00:00"
 }
