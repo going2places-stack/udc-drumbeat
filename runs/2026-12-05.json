@@ -1,9 +1,9 @@
 {
   "date": "2026-12-05",
-  "outcome": "PUBLISHED",
-  "note": "Published https://www.facebook.com/1722204973251470/posts/1750994043705896; All known URLs: https://www.facebook.com/1722204973251470/posts/1750994043705896",
+  "outcome": "ALREADY_POSTED",
+  "note": "Calendar says Posted; no new publish attempted.",
   "urls": [
     "https://www.facebook.com/1722204973251470/posts/1750994043705896"
   ],
-  "checked_at": "2026-12-05T14:00:20.277363+00:00"
+  "checked_at": "2026-12-05T14:05:05.401048+00:00"
 }
